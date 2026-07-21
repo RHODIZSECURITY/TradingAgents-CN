@@ -187,7 +187,7 @@ packaging==25.0
 pandas==2.3.2
 parsel==1.10.0
 peewee==3.18.2
-pillow==11.3.0
+pillow==12.3.0
 pip==25.2
 platformdirs==4.4.0
 plotly==6.3.0
